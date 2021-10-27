@@ -1,0 +1,1 @@
+https://github.com/hansputera/otakudesu-scrape/wiki/Usage
