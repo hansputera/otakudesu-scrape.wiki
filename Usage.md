@@ -16,3 +16,8 @@ otakudesu.getAnime('Boruto').then(console.log); // execute 'getAnime' method wit
 ```
 
 Easy right?
+
+## Links
+
+- Next: -
+- Before: [Installation](https://github.com/hansputera/otakudesu-scrape/wiki/Installation)
