@@ -1,10 +1,10 @@
-How to use `otakudesu-scrape` module?
+How to use `otakudesu-scraper` module?
 
 Very easy, you only need to import it. And run it.
 
 ## Examples
 ```ts
-import { OtakudesuInstance } from '@hansputera/otakudesu-scrape';
+import { OtakudesuInstance } from 'otakudesu-scraper';
 
 const otakudesu = new OtakudesuInstance(); // create otakudesu instance
 // Well, you can code it like this: "new OtakudesuInstance('https://otakudesumoved.com');"
